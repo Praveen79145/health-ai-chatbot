@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+__pycache__/
+
+# Environment
+.env
+*.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
